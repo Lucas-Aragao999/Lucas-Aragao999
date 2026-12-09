@@ -8,14 +8,17 @@ Sou desenvolvedor estagiário na **Texan Group**, apaixonado por tecnologia e se
 
 - **Python** - Backend, automação e análise de dados
 - **JavaScript** - Desenvolvimento web e aplicações modernas
-- **React Native** - Desenvolvimento mobile multiplataforma
-- **n8n** - Automação de workflows e integrações
-
+- **React** - Desenvolvimento mobile multiplataforma
+- **Typescript** - Desenvolvimento backend e APIs
+- **Vite** - Desenvolvimento de frontend para web e SaaS
+- **ThreeJS** - Acompanhamento para desenvolvimento frontend
+- **NeonDB** - Banco de dados postgrees
+- **Docker** - Infra e versionamento
+ 
 ## 🌱 Atualmente
 
 - 💼 Trabalhando como **Dev Estagiário** na [Texan Group](https://texangroup.com.br)
-- 🌟 Desenvolvendo projetos com Python e React Native
-- 🔄 Explorando automação com n8n
+- 🌟 Desenvolvendo projetos com Typescript e ViteJS
 - 📖 Sempre aprendendo novas tecnologias
 
 ## 📫 Entre em contato
